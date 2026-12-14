@@ -1,0 +1,6 @@
+# Системные файлы Windows
+Thumbs.db
+desktop.ini
+
+# Системные файлы macOS
+.DS_Store
